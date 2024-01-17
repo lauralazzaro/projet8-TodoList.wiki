@@ -10,38 +10,37 @@ The AdminController class is responsible for handling administrative actions rel
 ## Class Structure
 
 ### Methods
-* listAction(UserRepository $userRepository): Response
+1. listAction(UserRepository $userRepository): Response
 
-Route: /admin/users  
-Name: admin_user_list  
-Description: Renders the user list page for administrators.  
+_Route_: /admin/users  
+_Name_: admin_user_list  
+_Description_: Renders the user list page for administrators.  
+_Parameters_:  
+$userRepository: An instance of UserRepository for accessing user data.  
+_Returns_: Symfony Response object.  
+
+2. createAction(Request $request, UserRepository $userRepository, UserHelper $userHelper, Mailer $mailer): RedirectResponse|Response
+
+Route: /admin/users/create  
+Name: admin_user_create  
+Description: Handles the creation of a new user by administrators, including form validation and email notification.  
 Parameters:  
-$userRepository: An instance of UserRepository for accessing user data. 
- 
-Returns: Symfony Response object.  
-
-* createAction(Request $request, UserRepository $userRepository, UserHelper $userHelper, Mailer $mailer): RedirectResponse|Response
-
-Route: /admin/users/create
-Name: admin_user_create
-Description: Handles the creation of a new user by administrators, including form validation and email notification.
-Parameters:
-$request: Symfony Request object.
-$userRepository: An instance of UserRepository for accessing user data.
-$userHelper: An instance of UserHelper for user-related functionalities.
-$mailer: An instance of Mailer for sending emails.
+$request: Symfony Request object.  
+$userRepository: An instance of UserRepository for accessing user data.  
+$userHelper: An instance of UserHelper for user-related functionalities.  
+$mailer: An instance of Mailer for sending emails.  
 Returns: Symfony RedirectResponse or Response object.
 
-* editAction(User $user, Request $request, UserRepository $userRepository): RedirectResponse|Response
+3. editAction(User $user, Request $request, UserRepository $userRepository): RedirectResponse|Response
 
-Route: /admin/users/{id}/edit
-Name: admin_user_edit
-Description: Handles the editing of an existing user by administrators, including form validation and role adjustments.
-Parameters:
-$user: An instance of the User entity to be edited.
-$request: Symfony Request object.
-$userRepository: An instance of UserRepository for accessing user data.
-Returns: Symfony RedirectResponse or Response object.
+Route: /admin/users/{id}/edit.  
+Name: admin_user_edit.  
+Description: Handles the editing of an existing user by administrators, including form validation and role adjustments.   
+Parameters:  
+$user: An instance of the User entity to be edited.  
+$request: Symfony Request object.  
+$userRepository: An instance of UserRepository for accessing user data.  
+Returns: Symfony RedirectResponse or Response object.  
 
 ## Usage
 
