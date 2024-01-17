@@ -10,16 +10,17 @@ The AdminController class is responsible for handling administrative actions rel
 ## Class Structure
 
 ### Methods
-1. listAction(UserRepository $userRepository): Response
+* listAction(UserRepository $userRepository): Response
 
-Route: /admin/users
-Name: admin_user_list
-Description: Renders the user list page for administrators.
-Parameters:
-$userRepository: An instance of UserRepository for accessing user data.
-Returns: Symfony Response object.
+Route: /admin/users  
+Name: admin_user_list  
+Description: Renders the user list page for administrators.  
+Parameters:  
+$userRepository: An instance of UserRepository for accessing user data. 
+ 
+Returns: Symfony Response object.  
 
-2. createAction(Request $request, UserRepository $userRepository, UserHelper $userHelper, Mailer $mailer): RedirectResponse|Response
+* createAction(Request $request, UserRepository $userRepository, UserHelper $userHelper, Mailer $mailer): RedirectResponse|Response
 
 Route: /admin/users/create
 Name: admin_user_create
@@ -31,7 +32,7 @@ $userHelper: An instance of UserHelper for user-related functionalities.
 $mailer: An instance of Mailer for sending emails.
 Returns: Symfony RedirectResponse or Response object.
 
-3. editAction(User $user, Request $request, UserRepository $userRepository): RedirectResponse|Response
+* editAction(User $user, Request $request, UserRepository $userRepository): RedirectResponse|Response
 
 Route: /admin/users/{id}/edit
 Name: admin_user_edit
