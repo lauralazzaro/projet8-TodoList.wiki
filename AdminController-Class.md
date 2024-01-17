@@ -16,7 +16,7 @@ _Route_: /admin/users
 _Name_: admin_user_list  
 _Description_: Renders the user list page for administrators.  
 _Parameters_:  
-$userRepository: An instance of UserRepository for accessing user data.  
+  $userRepository: An instance of UserRepository for accessing user data.  
 _Returns_: Symfony Response object.  
 
 2. createAction(Request $request, UserRepository $userRepository, UserHelper $userHelper, Mailer $mailer): RedirectResponse|Response
