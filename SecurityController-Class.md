@@ -1,5 +1,3 @@
-# SecurityController Class Documentation
-
 ## Namespace
 
 `namespace App\Controller;`
