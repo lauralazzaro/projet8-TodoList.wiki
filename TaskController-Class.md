@@ -13,12 +13,12 @@ Additionally, it uses the TaskVoter for access control.
 ### Methods  
 1. **`listAction(TaskRepository $taskRepository): Response` ** 
 
-**Route:** `/tasks`
-**Name:** `task_list`
-**Description:** Renders the list of tasks.
-**Parameters:**
-$taskRepository: An instance of `TaskRepository` for accessing task data.
-**Returns:** Symfony `Response` object.   
+**Route:** `/tasks`.  
+**Name:** `task_list`.  
+**Description:** Renders the list of tasks.   
+**Parameters:**.     
+$taskRepository: An instance of `TaskRepository` for accessing task data.   
+**Returns:** Symfony `Response` object.      
 
 2. **`createAction(Request $request, TaskRepository $taskRepository)`**
 
@@ -51,7 +51,7 @@ $taskRepository: An instance of `TaskRepository` for accessing task data.
 `$taskRepository`: An instance of `TaskRepository` for accessing task data.   
 **Returns:** Symfony `Response` object.   
 
-5. deleteTaskAction(Task $task, TaskRepository $taskRepository)
+5. **`deleteTaskAction(Task $task, TaskRepository $taskRepository)`**
 
 **Route:** `/tasks/{id}/delete`.  
 **Name:** `task_delete`.  
