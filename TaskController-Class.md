@@ -11,7 +11,7 @@ Additionally, it uses the TaskVoter for access control.
 ## Class Structure
 
 ### Methods  
-1. **`listAction(TaskRepository $taskRepository): Response` ** 
+1. **`listAction(TaskRepository $taskRepository): Response`** 
 
 **Route:** `/tasks`.  
 **Name:** `task_list`.  
