@@ -75,4 +75,4 @@ This controller is designed for managing tasks within a Symfony application, pro
 
 ## Access Control
 
-Uses the TaskVoter for access control when editing or deleting tasks.
+Uses the `TaskVoter` for access control when editing or deleting tasks.
