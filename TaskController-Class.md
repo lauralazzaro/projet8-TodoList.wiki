@@ -1,12 +1,12 @@
 ## Namespace
-
+https://github.com/lauralazzaro/projet8-TodoList/wiki/TaskController-Class/_history
 `namespace App\Controller;`   
 
 ## Class Description
 
-The TaskController class manages actions related to task manipulation in a Symfony application.  
-It extends the AbstractController class and interacts with the TaskRepository for task data.  
-Additionally, it uses the TaskVoter for access control.
+The `TaskController` class manages actions related to task manipulation in a Symfony application.  
+It extends the `AbstractController` class and interacts with the `TaskRepository` for task data.  
+Additionally, it uses the `TaskVoter` for access control.
 
 ## Class Structure
 
