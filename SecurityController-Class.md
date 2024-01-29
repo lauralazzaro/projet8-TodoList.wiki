@@ -14,12 +14,12 @@ No specific class properties defined.
 ### Methods
 1. login(AuthenticationUtils $authenticationUtils): Response
 
-Route: /login. 
-Name: login. 
-Description: Handles the rendering of the login page, authentication error retrieval, and redirection for authenticated users.  
-Parameters:  
-$authenticationUtils: An instance of AuthenticationUtils for retrieving authentication-related information.  
-Returns: Symfony Response object.  
+Route: /login.  
+Name: login.   
+Description: Handles the rendering of the login page, authentication error retrieval, and redirection for authenticated users.    
+Parameters:    
+$authenticationUtils: An instance of AuthenticationUtils for retrieving authentication-related information.    
+Returns: Symfony Response object.   
 
 ## Usage
 
