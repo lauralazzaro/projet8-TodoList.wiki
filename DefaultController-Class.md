@@ -16,7 +16,7 @@ It extends the `AbstractController` class provided by Symfony.
 **Name**: `homepage`   
 **Description**: Renders the default homepage of the application.   
 **Parameters**: None.   
-**Returns**: Symfony _Response_ object.   
+**Returns**: Symfony `Response` object.   
 
 ## Usage
 
