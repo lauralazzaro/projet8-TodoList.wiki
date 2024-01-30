@@ -23,9 +23,9 @@ It extends the `AbstractController` class provided by Symfony to leverage its fu
 2. **`createAction(Request $request, UserRepository $userRepository, UserHelper $userHelper, Mailer $mailer): RedirectResponse|Response`**
 
 **Route**: `/admin/users/create`  
-Name: `admin_user_create`  
-Description: Handles the creation of a new user by administrators, including form validation and email notification.  
-Parameters:  
+**Name**: `admin_user_create`  
+**Description**: Handles the creation of a new user by administrators, including form validation and email notification.  
+**Parameters**:  
 `$request`: Symfony `Request` object.  
 `$userRepository`: An instance of `UserRepository` for accessing user data.  
 `$userHelper`: An instance of `UserHelper` for user-related functionalities.  
