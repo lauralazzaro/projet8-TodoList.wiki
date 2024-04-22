@@ -17,7 +17,7 @@ Additionally, it uses the `TaskVoter` for access control.
 **Name:** `task_list`.  
 **Description:** Renders the list of tasks.   
 **Parameters:**.     
-$taskRepository: An instance of `TaskRepository` for accessing task data.   
+`$taskRepository`: An instance of `TaskRepository` for accessing task data.   
 **Returns:** Symfony `Response` object.      
 
 2. **`createAction(Request $request, TaskRepository $taskRepository)`**
@@ -26,8 +26,8 @@ $taskRepository: An instance of `TaskRepository` for accessing task data.
 **Name:** `task_create`.  
 **Description:** Handles the creation of a new task.   
 **Parameters:**
-$request: Symfony `Request` object.   
-$taskRepository: An instance of `TaskRepository` for accessing task data.   
+`$request`: Symfony `Request` object.   
+`$taskRepository`: An instance of `TaskRepository` for accessing task data.   
 **Returns:** Symfony `Response` object.   
 
 3. **`editAction(Task $task, Request $request, TaskRepository $taskRepository)`**
